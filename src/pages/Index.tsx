@@ -11,18 +11,19 @@ const Index = () => {
           loop
           muted
           playsInline
-          className="absolute inset-0 w-full h-full object-cover saturate-150 brightness-110 contrast-110"
+          className="absolute inset-0 w-full h-full object-cover saturate-[1.3] brightness-105 contrast-105 hue-rotate-[10deg]"
         >
           <source src={heroBgVideo} type="video/mp4" />
         </video>
-        {/* Dark overlay for readability */}
-        <div className="absolute inset-0 bg-background/70 backdrop-blur-[2px]" />
+        {/* Gradient overlay for brand colors */}
+        <div className="absolute inset-0 bg-gradient-to-br from-beige/80 via-background/70 to-purple/20 backdrop-blur-[2px]" />
       </div>
 
       {/* Background gradient effects */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none z-[1]">
-        <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary/30 rounded-full blur-3xl" />
-        <div className="absolute top-1/2 -left-40 w-96 h-96 bg-primary/20 rounded-full blur-3xl" />
+        <div className="absolute -top-40 -right-40 w-96 h-96 bg-purple/25 rounded-full blur-3xl" />
+        <div className="absolute top-1/2 -left-40 w-96 h-96 bg-blue/15 rounded-full blur-3xl" />
+        <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-primary/20 rounded-full blur-3xl" />
       </div>
 
       <div className="relative z-10 min-h-screen flex items-center">
